@@ -1,0 +1,1 @@
+setlocale(LC_CTYPE, "es_EC.UTF-8");
